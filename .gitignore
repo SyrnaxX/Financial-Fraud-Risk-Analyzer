@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data — never commit large/raw data
+data/
+
+# Secrets 
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
